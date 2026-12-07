@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores da Marta | Doces & Salgados</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+            <div class="container">
+                <a class="navbar-brand" href="#inicio">
+                    <span class="brand-icon">✿</span> Sabores da Marta
+                    <small>DOCES & SALGADOS ARTESANAIS</small>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#doces">Doces</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#salgados">Salgados</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#kits">Kits festa</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                        <li class="nav-item ms-lg-2">
+                            <button class="theme-button" id="temaBtn" type="button" aria-label="Alternar tema">☾</button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 hero-text">
+                        <span class="eyebrow">FEITO COM CARINHO, PENSADO PARA VOCÊ</span>
+                        <h1>O sabor caseiro que deixa seus momentos <em>mais especiais.</em></h1>
+                        <p>Doces e salgados artesanais preparados com carinho para suas festas, encontros e momentos especiais.</p>
+                        <a href="#cardapio" class="btn btn-main">Conheça nosso cardápio <span>→</span></a>
+                        <div class="hero-note">♡ Encomendas feitas com carinho</div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=85" alt="Mesa com doces artesanais">
+                            <div class="image-label"><strong>Feito em casa</strong><br>com amor em cada detalhe</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="intro-section">
+            <div class="container text-center">
+                <span class="eyebrow">UM POUQUINHO DE CARINHO EM CADA RECEITA</span>
+                <h2>Bem-vindo à nossa cozinha!</h2>
+                <p>Na Sabores da Marta, cada receita é preparada pensando em transformar momentos simples em lembranças deliciosas.</p>
+            </div>
+        </section>
+
+        <section class="menu-section" id="cardapio">
+            <div class="container">
+                <div class="section-heading text-center">
+                    <span class="eyebrow">ESCOLHA SEUS FAVORITOS</span>
+                    <h2>Nosso cardápio</h2>
+                    <p>Encontre o sabor perfeito para a sua ocasião.</p>
+                </div>
+
+                <div class="filter-buttons text-center">
+                    <button class="filter-btn active" data-filtro="todos">Todos</button>
+                    <button class="filter-btn" data-filtro="doces">Doces</button>
+                    <button class="filter-btn" data-filtro="salgados">Salgados</button>
+                </div>
+
+                <div class="row g-4" id="listaProdutos">
+                    <div class="col-sm-6 col-lg-4 produto" id="doces" data-categoria="doces">
+                        <article class="product-card">
+                            <img src="https://canaldareceita.com.br/wp-content/uploads/2025/05/Brigadeiro-Gourmet.jpg" alt="Brigadeiros gourmet variados">
+                            <div class="product-info">
+                                <span class="product-category">DOCES</span>
+                                <h3>Brigadeiro gourmet</h3>
+                                <p>Brigadeiro cremoso, feito com chocolate e muito carinho.</p>
+                                <div class="product-bottom"><strong>R$ 3,50 <small>/ unidade</small></strong><button class="add-btn" data-nome="Brigadeiro gourmet" data-preco="3.50">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 produto" data-categoria="doces">
+                        <article class="product-card">
+                            <img src="bolo.jpg" alt="Bolo de pote em camadas dentro de um copo">
+                            <div class="product-info">
+                                <span class="product-category">DOCES</span>
+                                <h3>Bolo de pote</h3>
+                                <p>Massa fofinha com recheio cremoso em camadas.</p>
+                                <div class="product-bottom"><strong>R$ 10,00 <small>/ unidade</small></strong><button class="add-btn" data-nome="Bolo de pote" data-preco="10">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 produto" data-categoria="doces">
+                        <article class="product-card">
+                            <img src="https://cdn.awsli.com.br/2500x2500/2610/2610989/produto/313481065/25-doces-1097q15qhk.png" alt="Caixa com docinhos artesanais variados">
+                            <div class="product-info">
+                                <span class="product-category">DOCES</span>
+                                <h3>Caixa de docinhos</h3>
+                                <p>Seleção de docinhos artesanais para compartilhar.</p>
+                                <div class="product-bottom"><strong>R$ 35,00 <small>/ 12 unidades</small></strong><button class="add-btn" data-nome="Caixa de docinhos (12 unidades)" data-preco="35">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 produto" id="salgados" data-categoria="salgados">
+                        <article class="product-card">
+                            <img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/coxinha.jpg" alt="Coxinhas de frango brasileiras">
+                            <div class="product-info">
+                                <span class="product-category">SALGADOS</span>
+                                <h3>Coxinha de frango</h3>
+                                <p>Massa macia, recheio bem temperado e casquinha crocante.</p>
+                                <div class="product-bottom"><strong>R$ 5,00 <small>/ unidade</small></strong><button class="add-btn" data-nome="Coxinha de frango" data-preco="5">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 produto" data-categoria="salgados">
+                        <article class="product-card">
+                            <img src="https://www.padariavianney.com.br/web/image/product.template/5687/image_1024?unique=d2a0bd7" alt="Empadinhas de frango">
+                            <div class="product-info">
+                                <span class="product-category">SALGADOS</span>
+                                <h3>Empadinha</h3>
+                                <p>Pequena, delicada e com recheio saboroso.</p>
+                                <div class="product-bottom"><strong>R$ 4,50 <small>/ unidade</small></strong><button class="add-btn" data-nome="Empadinha" data-preco="4.50">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-sm-6 col-lg-4 produto" data-categoria="salgados">
+                        <article class="product-card">
+                            <img src="https://kidmarujo.com.br/assets/images/cardapio/salgados-fritos.jpg" alt="Bandeja com salgados variados para festa">
+                            <div class="product-info">
+                                <span class="product-category">SALGADOS</span>
+                                <h3>Cento de salgados</h3>
+                                <p>Sortidos para deixar sua comemoração completa.</p>
+                                <div class="product-bottom"><strong>R$ 120,00 <small>/ 100 unidades</small></strong><button class="add-btn" data-nome="Cento de salgados sortidos" data-preco="120">Adicionar +</button></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="order-section" id="pedido">
+            <div class="container">
+                <div class="row g-4 align-items-start">
+                    <div class="col-lg-5">
+                        <span class="eyebrow">SUA SELEÇÃO</span>
+                        <h2>Monte seu pedido</h2>
+                        <p>Adicione os produtos que deseja e confira o resumo antes de enviar sua mensagem.</p>
+                        <div class="cart-box">
+                            <div class="cart-title"><h3>Meu pedido</h3><span id="quantidadeItens">0 itens</span></div>
+                            <div id="itensCarrinho" class="cart-items">Seu pedido está vazio. Adicione algum produto do cardápio!</div>
+                            <div class="cart-total"><span>Total estimado</span><strong id="valorTotal">R$ 0,00</strong></div>
+                            <button class="btn btn-main w-100" id="enviarPedido">Enviar pedido pelo WhatsApp →</button>
+                            <button class="clear-btn" id="limparPedido">Limpar pedido</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 offset-lg-1 calculator">
+                        <span class="eyebrow">VAI FAZER UMA FESTA?</span>
+                        <h2>Calculadora de festa</h2>
+                        <p>Informe a quantidade de convidados para receber uma sugestão inicial.</p>
+                        <label for="convidados" class="form-label">Número de convidados</label>
+                        <input type="number" id="convidados" class="form-control" min="1" placeholder="Ex.: 30">
+                        <button class="btn btn-outline-main mt-3" id="calcularFesta">Calcular quantidade</button>
+                        <div id="resultadoFesta" class="calculator-result">A sugestão aparecerá aqui.</div>
+                        <small>* Estimativa de 10 salgados e 5 doces por pessoa.</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="kits-section" id="kits">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6">
+                        <img class="kits-image" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=1000&q=85" alt="Mesa decorada para festa">
+                    </div>
+                    <div class="col-lg-6 kits-text">
+                        <span class="eyebrow">MOMENTOS QUE MERECEM COMEMORAÇÃO</span>
+                        <h2>Deixe sua festa ainda mais gostosa!</h2>
+                        <p>Conte com nossos doces e salgados para aniversários, reuniões e comemorações. Entre em contato para montar um kit do seu jeito.</p>
+                        <a href="#pedido" class="btn btn-main">Montar meu pedido →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <a class="footer-brand" href="#inicio">✿ Sabores da Marta</a>
+                    <p>Doces e salgados artesanais feitos com carinho para deixar seus momentos mais gostosos.</p>
+                </div>
+                <div class="col-sm-6 col-lg-3">
+                    <h3>Atendimento</h3>
+                    <p>Segunda a sábado<br> das 9h às 18h</p>
+                    <p>Encomendas com antecedência.</p>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <h3>Fale com a gente</h3>
+                    <p>Consulte disponibilidade e região de entrega pelo WhatsApp.</p>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <span class="footer-dot"> • </span>
+                    <a href="#pedido">Fazer encomenda</a>
+                </div>
+            </div>
+            <div class="copyright">© 2026 Sabores da Marta. Feito com carinho.</div>
+        </div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappFlutuante" href="#" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp">☏</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
